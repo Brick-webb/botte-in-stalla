@@ -1,0 +1,1 @@
+fit();Promise.all([loadSprites(),document.fonts.load('20px PixTitle').then(()=>document.fonts.load('700 20px "PixText"')).catch(()=>{})]).then(()=>{for(const k in POR)delete POR[k];let v=null;try{v=localStorage.getItem('botte_tut')}catch(e){}if(!v){S.first=true;S.t0=0;G.scr='tutdev'}window.READY=1;requestAnimationFrame(loop)});

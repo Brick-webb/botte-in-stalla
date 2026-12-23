@@ -1,0 +1,41 @@
+# Botte in Stalla
+
+Picchiaduro 2D in pixel art per 1-4 giocatori sullo stesso PC, ispirato alla Stalla di Blur. Gira nel browser, senza installare niente.
+
+![Schermata iniziale](immagini/titolo.png)
+
+## Come si gioca
+
+Scarica `index.html` e aprilo con Chrome o Edge. Al primo avvio parte il tutorial. Meglio a schermo intero (F11).
+
+| Azione | Tastiera 1 + mouse | Tastiera 2 | Controller (Xbox / PlayStation) |
+|---|---|---|---|
+| Muoviti | A / D | Frecce | Levetta |
+| Salta | Spazio | Freccia su | A / Croce |
+| Attacca | Click sinistro | J o Num 1 | X / Quadrato |
+| Para | Click destro | K o Num 2 | LB / L1 |
+| Schiva | Shift sinistro | L o Num 3 | B / Cerchio |
+| Speciale | Q | U o Num 4 | Y / Triangolo |
+| Mossa finale | R | I o Num 5 | RB / R1 |
+
+Esc mette in pausa, M toglie l'audio. In 3 o 4 giocatori servono uno o due controller.
+
+## Cosa c'è dentro
+
+- 9 lottatori, ognuno con combo, speciale, finale, vittoria e sconfitta diverse
+- Combattimento libero, 2 contro 2, giocatori contro CPU, arcade, allenamento e tutorial
+
+![Selezione](immagini/selezione.png)
+![Rissa in quattro](immagini/rissa.png)
+
+## Modificare il gioco
+
+Il codice è in `src/`. Dopo una modifica esegui `python3 build.py`: ricrea `index.html`.
+In `personaggi/` ci sono gli script usati per disegnare i lottatori; per rieseguirli servono anche i modelli base di MakeHuman, non inclusi.
+
+## Crediti
+
+- Modelli di partenza dei corpi e dei vestiti: MakeHuman (CC0)
+- Caratteri Jersey 10 e Jersey 25 (SIL Open Font License, vedi `font/OFL.txt`)
+
+Progetto amatoriale fatto da un fan. Non è ufficiale: i creator a cui si ispira non lo hanno realizzato né approvato.
