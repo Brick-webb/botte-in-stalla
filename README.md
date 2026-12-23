@@ -6,7 +6,7 @@ Picchiaduro 2D in pixel art per 1-4 giocatori sullo stesso PC, ispirato alla Sta
 
 ## Come si gioca
 
-Scarica `index.html` e aprilo con Chrome o Edge. Al primo avvio parte il tutorial. Meglio a schermo intero (F11).
+**[Gioca subito nel browser](https://brick-webb.github.io/botte-in-stalla/)** con Chrome o Edge, oppure scarica `index.html` e aprilo sul PC. Al primo avvio parte il tutorial. Meglio a schermo intero (F11).
 
 | Azione | Tastiera 1 + mouse | Tastiera 2 | Controller (Xbox / PlayStation) |
 |---|---|---|---|
