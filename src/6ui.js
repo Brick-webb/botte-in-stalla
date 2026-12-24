@@ -65,7 +65,7 @@ function fightScr(n){
 /* ---------- CICLO ---------- */
 let acc=0,last=0;
 function tick(){pollDevs();if(G.scr==='fight'){if(!G.paused)updFight()}else G.t++}
-function render(){ctx.setTransform(DPR,0,0,DPR,0,0);hits=[];const n=nav();({title,select,tutdev,opt:optScr,book,ctrl,fight:()=>fightScr(n)})[G.scr]();
+function render(){ctx.setTransform(DPR,0,0,DPR,0,0);hits=[];const n=nav();({title,select,tutdev,net,opt:optScr,book,ctrl,fight:()=>fightScr(n)})[G.scr]();
  let hv=false;for(const h of hits)if(hov(h.x,h.y,h.w,h.h)){hv=true;if(h.hover&&(S.hx!==ui.mx||S.hy!==ui.my))h.hover()}S.hx=ui.mx;S.hy=ui.my;cv.style.cursor=live()?'none':hv?'pointer':'default';
  if(ui.click){const[x,y]=ui.click;ui.lx=x;ui.click=null;const h=[...hits].reverse().find(h=>x>=h.x&&x<=h.x+h.w&&y>=h.y&&y<=h.y+h.h);if(h)h.fn()}ui.ok=ui.back=false}
 function edgeClear(){dev.forEach(d=>d.e={})}

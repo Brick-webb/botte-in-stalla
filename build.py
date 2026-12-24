@@ -9,6 +9,8 @@ h=f'''<!DOCTYPE html>
 @font-face{{font-family:"PixText";font-weight:700;src:url(data:font/woff2;base64,{b('jersey-10-latin-400-normal.woff2')})}}
 html,body{{margin:0;height:100%;background:#120a0c;overflow:hidden}}body{{display:grid;place-items:center}}canvas{{display:block;touch-action:none}}</style></head>
 <body><canvas id="c" aria-label="Botte in Stalla, picchiaduro da 1 a 4 giocatori"></canvas><script>
+{open('librerie/peerjs.min.js').read()}
+</script><script>
 {js}
 </script></body></html>'''
 open('index.html','w').write(h);print(len(h))

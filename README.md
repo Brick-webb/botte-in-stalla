@@ -23,10 +23,12 @@ Esc mette in pausa, M toglie l'audio. In 3 o 4 giocatori servono uno o due contr
 ## Cosa c'è dentro
 
 - 9 lottatori, ognuno con combo, speciale, finale, vittoria e sconfitta diverse
+- Online 1 contro 1: crei una stanza e mandi il link o il codice a un amico
 - Combattimento libero, 2 contro 2, giocatori contro CPU, arcade, allenamento e tutorial
 
 ![Selezione](immagini/selezione.png)
 ![Rissa in quattro](immagini/rissa.png)
+![Online](immagini/online.png)
 
 ## Modificare il gioco
 
@@ -36,6 +38,7 @@ In `personaggi/` ci sono gli script usati per disegnare i lottatori; per riesegu
 ## Crediti
 
 - Modelli di partenza dei corpi e dei vestiti: MakeHuman (CC0)
+- Collegamento online: PeerJS (licenza MIT, vedi `librerie/PEERJS-LICENSE.txt`)
 - Caratteri Jersey 10 e Jersey 25 (SIL Open Font License, vedi `font/OFL.txt`)
 
 Progetto amatoriale fatto da un fan. Non è ufficiale: i creator a cui si ispira non lo hanno realizzato né approvato.

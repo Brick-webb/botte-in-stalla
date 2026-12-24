@@ -26,9 +26,9 @@ title=function(){const n=nav(),L=MENU.length;if(n.u){S.sel=(S.sel+L-1)%L;AU.play
  // colonna del menu
  ctx.fillStyle='rgba(20,7,15,.93)';ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(520,0);ctx.lineTo(430,H);ctx.lineTo(0,H);ctx.fill();ctx.fillStyle='#c8202a';ctx.beginPath();ctx.moveTo(520,0);ctx.lineTo(534,0);ctx.lineTo(444,H);ctx.lineTo(430,H);ctx.fill();ctx.fillStyle='#ffc933';ctx.beginPath();ctx.moveTo(534,0);ctx.lineTo(540,0);ctx.lineTo(450,H);ctx.lineTo(444,H);ctx.fill();
  big('BOTTE',262,142,158,'#ff7a4a','#d81f2c','#fff');big('IN STALLA',250,226,94,'#fff2a0','#ffa51f','#fff');
- MENU.forEach((m,i)=>{const y=262+i*58,on=S.sel===i,x=30-(i*7.2)*0,w=on?404-i*7:372-i*7;ctx.save();ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+w,y);ctx.lineTo(x+w-7,y+48);ctx.lineTo(x,y+48);ctx.closePath();ctx.fillStyle=on?'#ffc933':'#2c1420';ctx.fill();if(on){ctx.fillStyle='#fff3b0';ctx.fillRect(x,y,w-2,5);ctx.fillStyle='#d8881a';ctx.fillRect(x,y+42,w-7,6)}else{ctx.fillStyle='#45222f';ctx.fillRect(x,y,w-1,3)}ctx.restore();
-  txt(m[0],x+(on?46:22),y+36,28,on?'#1c0a12':'#f3dccb');if(on){const b=Math.floor(G.t/14)%2*4;ctx.fillStyle='#c8202a';ctx.beginPath();ctx.moveTo(x+14+b,y+12);ctx.lineTo(x+32+b,y+24);ctx.lineTo(x+14+b,y+36);ctx.fill()}
-  btn(x,y,410,56,()=>go(i),()=>{if(S.sel!==i){S.sel=i;AU.play('sel')}})});
+ MENU.forEach((m,i)=>{const y=258+i*52,on=S.sel===i,x=30-(i*7.2)*0,w=on?404-i*7:372-i*7;ctx.save();ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+w,y);ctx.lineTo(x+w-7,y+44);ctx.lineTo(x,y+44);ctx.closePath();ctx.fillStyle=on?'#ffc933':'#2c1420';ctx.fill();if(on){ctx.fillStyle='#fff3b0';ctx.fillRect(x,y,w-2,5);ctx.fillStyle='#d8881a';ctx.fillRect(x,y+39,w-7,5)}else{ctx.fillStyle='#45222f';ctx.fillRect(x,y,w-1,3)}ctx.restore();
+  txt(m[0],x+(on?46:22),y+33,27,on?'#1c0a12':'#f3dccb');if(on){const b=Math.floor(G.t/14)%2*4;ctx.fillStyle='#c8202a';ctx.beginPath();ctx.moveTo(x+14+b,y+11);ctx.lineTo(x+32+b,y+22);ctx.lineTo(x+14+b,y+33);ctx.fill()}
+  btn(x,y,410,51,()=>go(i),()=>{if(S.sel!==i){S.sel=i;AU.play('sel')}})});
  txt(MENU[S.sel][1],32,650,22,'#ffd98a','left',0,'b');txt('W/S: scegli   Spazio o click: conferma   M: audio',32,690,16,'#b9988f','left',0,'b');
  if(n.ok)go(S.sel)};
 
